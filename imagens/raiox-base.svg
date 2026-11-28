@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1450" width="700" height="1450" role="img"
+     aria-label="Raio-X da base da antena ground plane em comprimento integral: cano de PVC de 32 mm com 305 mm em cima, bucha de reducao 40 por 32, cano de 40 mm com 140 mm embaixo, tubo de aluminio de 25 mm inserido 320 mm, dois parafusos M5 passantes, dois furos de 3 mm com os fios passados e torcidos, resistor de 100 kohms em serie no fio B, conector SO-239 e as saidas dos radiais">
+  <defs>
+    <pattern id="grade" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#16375a" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="grade-fina" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M4 0H0V4" fill="none" stroke="#122c4a" stroke-width="0.4"/>
+    </pattern>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1l9 4-9 4z" fill="#7fd4ff"/>
+    </marker>
+    <style>
+      .bp    { font-family:"Consolas","DejaVu Sans Mono",monospace; }
+      .rot   { font-size:12px;   fill:#cfe9ff; letter-spacing:.04em; }
+      .rot-s { font-size:10px;   fill:#6fa9d4; letter-spacing:.10em; }
+      .cota  { font-size:11px;   fill:#7fd4ff; letter-spacing:.04em; }
+      .tit   { font-size:15px;   fill:#ffffff; letter-spacing:.16em; font-weight:700; }
+      .sub   { font-size:9.5px;  fill:#6fa9d4; letter-spacing:.16em; }
+      .dim   { fill:none; stroke:#7fd4ff; stroke-width:.9; }
+      .lead  { fill:none; stroke:#4d80ab; stroke-width:.9; }
+      .pvc   { fill:#78c8ff; fill-opacity:.10; stroke:#6fb8e8; stroke-width:1.5; }
+      .pvc-i { fill:none; stroke:#6fb8e8; stroke-width:.8; stroke-dasharray:3 3; }
+      .alu   { fill:#cfe8ff; fill-opacity:.26; stroke:#a9d4f5; stroke-width:1.4; }
+      .met   { fill:#dfefff; fill-opacity:.55; stroke:#eaf6ff; stroke-width:1.1; }
+      .lat   { fill:#ffd79a; fill-opacity:.45; stroke:#ffca77; stroke-width:1.1; }
+      .cobre { fill:none; stroke:#ff9d5c; stroke-width:2.4; stroke-linecap:round; }
+      .res   { fill:#ffcf7a; fill-opacity:.55; stroke:#ffcf7a; stroke-width:1.2; }
+      .eixo  { fill:none; stroke:#4d80ab; stroke-width:.7; stroke-dasharray:14 4 3 4; }
+    </style>
+  </defs>
+
+  <rect width="700" height="1450" fill="#0a1e33"/>
+  <rect width="700" height="1450" fill="url(#grade-fina)"/>
+  <rect width="700" height="1450" fill="url(#grade)"/>
+
+  <!-- ===================== CARIMBO ===================== -->
+  <g class="bp">
+    <text class="tit" x="26" y="34">RAIO-X DA BASE</text>
+    <text class="sub" x="26" y="50">GROUND PLANE 1/4 &#955; &#183; 27 MHz</text>
+    <text class="sub" x="26" y="64">COMPRIMENTO INTEGRAL &#183; COTAS EM mm</text>
+    <text class="sub" x="26" y="78">MASTRO OMITIDO</text>
+  </g>
+
+  <!-- legenda -->
+  <g class="bp" transform="translate(474,18)">
+    <text class="sub" x="0" y="0">LEGENDA</text>
+    <rect class="pvc" x="0" y="10" width="20" height="11"/><text class="rot-s" x="28" y="19">PVC</text>
+    <rect class="alu" x="0" y="28" width="20" height="11"/><text class="rot-s" x="28" y="37">ALUM&#205;NIO</text>
+    <rect class="met" x="0" y="46" width="20" height="11"/><text class="rot-s" x="28" y="55">INOX</text>
+    <rect class="lat" x="0" y="64" width="20" height="11"/><text class="rot-s" x="28" y="73">LAT&#195;O</text>
+    <path class="cobre" d="M0 88h20"/><text class="rot-s" x="28" y="91">COBRE</text>
+  </g>
+
+  <path class="eixo" d="M270 118v1300"/>
+
+  <!-- ===================== TUBO DE ALUM&#205;NIO ===================== -->
+  <rect class="alu" x="239" y="78" width="62.5" height="872"/>
+  <path class="pvc-i" d="M242.5 78v872M297.5 78v872"/>
+
+  <!-- ruptura do elemento, acima do cap -->
+  <path d="M231 92c10-6 20 6 30 0s20 6 30 0 20 6 18 0" fill="#0a1e33" stroke="#a9d4f5" stroke-width="1.2"/>
+  <path d="M231 104c10-6 20 6 30 0s20 6 30 0 20 6 18 0" fill="#0a1e33" stroke="#a9d4f5" stroke-width="1.2"/>
+  <rect x="231" y="92" width="78" height="12" fill="#0a1e33"/>
+  <text class="bp rot-s" x="330" y="86">SEGUE 2,28 m AT&#201; A PONTA</text>
+
+  <!-- ===================== CAP SUPERIOR (PVC 1") ===================== -->
+  <path class="pvc" d="M222.5 152v-6a8 8 0 0 1 8-8h8.5v-6h-7a4 4 0 0 1 0-8h1v-6h56v6h1a4 4 0 0 1 0 8h-7v6h8.5a8 8 0 0 1 8 8v6z"/>
+  <rect class="pvc" x="222.5" y="152" width="95" height="63"/>
+  <path class="pvc-i" d="M230 152v63M310 152v63"/>
+
+  <!-- ===================== CANO DE 1" (32 mm) &#183; 305 mm ===================== -->
+  <rect class="pvc" x="230" y="150" width="5.25" height="763"/>
+  <rect class="pvc" x="304.75" y="150" width="5.25" height="763"/>
+  <path class="pvc-i" d="M230 150h80"/>
+
+  <!-- parafuso M5 n1 &#183; 20 mm da boca -->
+  <rect class="met" x="214" y="194" width="112" height="12" rx="1.5"/>
+  <rect class="met" x="206" y="189" width="9" height="22" rx="1.5"/>
+  <rect class="met" x="325" y="190" width="14" height="20" rx="1.5"/>
+
+  <!-- parafuso M5 n2 &#183; 270 mm da boca -->
+  <rect class="met" x="214" y="819" width="112" height="12" rx="1.5"/>
+  <rect class="met" x="206" y="814" width="9" height="22" rx="1.5"/>
+  <rect class="met" x="325" y="815" width="14" height="20" rx="1.5"/>
+
+  <!-- ===================== BUCHA DE REDU&#199;&#195;O 40x32 ===================== -->
+  <path class="pvc" d="M214 850h112v63h4v42H210v-42h4z"/>
+  <path class="pvc-i" d="M235.25 850v63M304.75 850v63"/>
+  <path class="pvc-i" d="M226 913v42M314 913v42"/>
+
+  <!-- ===================== CANO DE 1&#188;" (40 mm) &#183; 140 mm ===================== -->
+  <rect class="pvc" x="220" y="913" width="6" height="350"/>
+  <rect class="pvc" x="314" y="913" width="6" height="350"/>
+
+  <!-- ============ FIOS PRESOS POR FURO E TOR&#199;&#195;O &#183; 310 mm ============ -->
+  <!-- dois furos de 3 mm na mesma altura, a 90 graus um do outro -->
+  <circle cx="239" cy="925" r="4.5" fill="#0a1e33" stroke="#a9d4f5" stroke-width="1.3"/>
+  <circle cx="301.5" cy="925" r="4.5" fill="#0a1e33" stroke="#a9d4f5" stroke-width="1.3"/>
+
+  <!-- fio B: entra pelo furo esquerdo, tor&#231;&#227;o do lado de fora, desce ao resistor -->
+  <path class="cobre" d="M262 925h-28"/>
+  <path class="cobre" d="M234 916q-9 4.5 0 9q-9 4.5 0 9q-9 4.5 0 9"/>
+  <path class="cobre" d="M234 943c2 32 5 88 7 133"/>
+
+  <!-- fio A: entra pelo furo direito, tor&#231;&#227;o do lado de fora, desce ao pino central -->
+  <path class="cobre" d="M279 925h28"/>
+  <path class="cobre" d="M307 916q9 4.5 0 9q9 4.5 0 9q9 4.5 0 9"/>
+  <path class="cobre" d="M307 943c-4 44-33 200-37 347"/>
+
+  <!-- borda inferior do tubo, 320 mm -->
+  <path class="pvc-i" d="M239 950h62.5"/>
+  <rect class="res" x="233" y="1076" width="16" height="44" rx="4"/>
+  <path class="cobre" d="M241 1120v170"/>
+
+  <!-- ===================== CAP INFERIOR (PVC 1&#188;") ===================== -->
+  <path class="pvc" d="M210 1250h120v92a7 7 0 0 1-7 7H217a7 7 0 0 1-7-7z"/>
+  <path class="pvc-i" d="M220 1250v79M320 1250v79"/>
+  <path class="pvc-i" d="M210 1329h120"/>
+
+  <!-- sa&#237;das dos radiais -->
+  <circle cx="215" cy="1272" r="5" fill="#0a1e33" stroke="#6fb8e8" stroke-width="1.1"/>
+  <circle cx="325" cy="1272" r="5" fill="#0a1e33" stroke="#6fb8e8" stroke-width="1.1"/>
+  <path class="cobre" d="M215 1272h-40M325 1272h40"/>
+  <path class="cobre" d="M175 1272c-18 0-32 8-42 24M365 1272c18 0 32 8 42 24"/>
+
+  <!-- ===================== CONECTOR SO-239 ===================== -->
+  <rect class="lat" x="228" y="1290" width="84" height="11" rx="1"/>
+  <rect class="met" x="266" y="1262" width="8" height="28" rx="1"/>
+  <rect class="lat" x="252" y="1301" width="36" height="40"/>
+  <path class="pvc-i" d="M252 1310h36M252 1320h36M252 1330h36"/>
+  <rect class="lat" x="244" y="1341" width="52" height="20" rx="2"/>
+  <rect class="met" x="234" y="1284" width="7" height="42" rx="1"/>
+  <rect class="met" x="228" y="1326" width="19" height="8" rx="1.5"/>
+  <rect class="met" x="299" y="1284" width="7" height="42" rx="1"/>
+  <rect class="met" x="293" y="1326" width="19" height="8" rx="1.5"/>
+  <path class="cobre" d="M230 1288q7-5 14 0M230 1295q7-5 14 0"/>
+  <path class="cobre" d="M296 1288q7-5 14 0M296 1295q7-5 14 0"/>
+  <path class="cobre" d="M237 1284c-14-4-22-6-22-12M303 1284c14-4 22-6 22-12"/>
+  <path d="M270 1361v46" fill="none" stroke="#8fb6d6" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- ===================== COTAS &#192; ESQUERDA ===================== -->
+  <g class="bp">
+    <path class="dim" d="M168 150v763" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <path class="dim" d="M162 150h12M162 913h12"/>
+    <text class="cota" x="156" y="528" text-anchor="end">305</text>
+    <text class="rot-s" x="156" y="542" text-anchor="end">CANO 1&#34; &#183; DE 32 mm</text>
+
+    <path class="dim" d="M168 913v350" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <path class="dim" d="M162 1263h12"/>
+    <text class="cota" x="156" y="1084" text-anchor="end">140</text>
+    <text class="rot-s" x="156" y="1098" text-anchor="end">CANO 1&#188;&#34; &#183; DE 40 mm</text>
+
+    <text class="rot-s" x="112" y="140" text-anchor="end">A PARTIR DA BOCA</text>
+    <path class="dim" d="M118 150v50" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <text class="cota" x="112" y="180" text-anchor="end">20</text>
+    <path class="dim" d="M118 150v675" marker-end="url(#seta)"/>
+    <text class="cota" x="112" y="800" text-anchor="end">270</text>
+    <path class="dim" d="M118 150v775" marker-end="url(#seta)"/>
+    <text class="cota" x="112" y="930" text-anchor="end">310</text>
+    <path class="dim" d="M118 150v800" marker-end="url(#seta)"/>
+    <text class="cota" x="112" y="962" text-anchor="end">320</text>
+  </g>
+
+  <!-- ===================== COTAS DE DI&#194;METRO ===================== -->
+  <g class="bp">
+    <path class="dim" d="M226 1190h88" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <path class="lead" d="M226 1190h-96"/>
+    <text class="cota" x="124" y="1194" text-anchor="end">&#8960;35,2 FURO</text>
+
+    <path class="dim" d="M220 1420h100" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <path class="dim" d="M220 1414v12M320 1414v12"/>
+    <text class="cota" x="330" y="1424">&#8960;40 EXTERNO</text>
+
+    <path class="dim" d="M239 1442h62.5" marker-start="url(#seta)" marker-end="url(#seta)"/>
+    <path class="dim" d="M239 1436v12M301.5 1436v12"/>
+    <text class="cota" x="312" y="1446">&#8960;25 TUBO AL</text>
+  </g>
+
+  <!-- ===================== CHAMADAS &#192; DIREITA ===================== -->
+  <g class="bp">
+    <path class="lead" d="M318 146h46"/>
+    <text class="rot" x="370" y="142">Cap de PVC 1&#34;</text>
+    <text class="rot-s" x="370" y="156">FURO DE 25 mm PARA O TUBO</text>
+
+    <path class="lead" d="M339 200h25"/>
+    <text class="rot" x="370" y="196">Parafuso M5 passante &#183; 20 mm</text>
+    <text class="rot-s" x="370" y="210">SOB O CAP &#183; ZONA PROIBIDA</text>
+
+    <path class="lead" d="M310 470h54"/>
+    <text class="rot" x="370" y="466">Trecho vazio</text>
+    <text class="rot-s" x="370" y="480">S&#211; O TUBO DE ALUM&#205;NIO POR DENTRO</text>
+    <text class="rot-s" x="370" y="494">FOLGA RADIAL DE 1,4 mm</text>
+
+    <path class="lead" d="M339 825h25"/>
+    <text class="rot" x="370" y="821">Parafuso M5 passante &#183; 270 mm</text>
+    <text class="rot-s" x="370" y="835">EXPOSTO &#183; ISOLAR COM AUTOFUS&#195;O</text>
+
+    <path class="lead" d="M330 880h34"/>
+    <text class="rot" x="370" y="876">Bucha de redu&#231;&#227;o 40&#215;32</text>
+    <text class="rot-s" x="370" y="890">SOCKET COME&#199;A EM 280 mm</text>
+    <text class="rot-s" x="370" y="904">O M5 PASSA 10 mm ACIMA DELE</text>
+
+    <path class="lead" d="M310 921h54v14"/>
+    <text class="rot" x="370" y="939">2 furos de 3 mm &#183; 310 mm</text>
+    <text class="rot-s" x="370" y="953">NA MESMA ALTURA, A 90&#176; UM DO OUTRO</text>
+    <text class="rot-s" x="370" y="967">FIO PASSA, VOLTA E TORCE SOBRE SI</text>
+    <text class="rot-s" x="370" y="981">SEM PARAFUSO &#183; N&#195;O ESPANA NEM AFROUXA</text>
+
+    <path class="lead" d="M302 1010h62"/>
+    <text class="rot" x="370" y="1006">Base do tubo &#183; 320 mm</text>
+    <text class="rot-s" x="370" y="1020">DAQUI PARA BAIXO, S&#211; OS FIOS</text>
+
+    <path class="lead" d="M272 1100h92"/>
+    <text class="rot" x="370" y="1082">Os dois fios descem juntos</text>
+    <text class="rot-s" x="370" y="1096">FIO A &#8594; PINO CENTRAL &#183; RF</text>
+    <text class="rot-s" x="370" y="1110">FIO B &#8594; RESISTOR &#8594; FLANGE</text>
+
+    <path class="lead" d="M233 1098h-40v-60h-64"/>
+    <text class="rot" x="124" y="1024" text-anchor="end">Resistor 100 k&#937;</text>
+    <text class="rot-s" x="124" y="1038" text-anchor="end">EM S&#201;RIE NO FIO B</text>
+
+    <path class="lead" d="M330 1272h34"/>
+    <text class="rot" x="370" y="1250">Sa&#237;da dos radiais</text>
+    <text class="rot-s" x="370" y="1264">4 FUROS DE 3 mm NA LATERAL</text>
+
+    <path class="lead" d="M312 1296h52"/>
+    <text class="rot" x="370" y="1292">Flange do SO-239</text>
+    <text class="rot-s" x="370" y="1306">RADIAIS ENROLADOS NOS M4</text>
+
+    <path class="lead" d="M296 1351h68"/>
+    <text class="rot" x="370" y="1347">Rosca &#8594; PL-259</text>
+    <text class="rot-s" x="370" y="1361">CABO COAXIAL RG-58</text>
+  </g>
+</svg>
